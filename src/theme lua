@@ -1,0 +1,18 @@
+-- ANHDEPZAI BLUE NEON THEME
+
+local Theme = {}
+
+Theme.name = "ANHDEPZAI BLUE"
+Theme.version = "1.0"
+
+Theme.colors = {
+    primary = "#168BFF",
+    secondary = "#00C8FF",
+    background = "#10141D",
+    text = "#FFFFFF"
+}
+
+Theme.title = "🔷 ANHDEPZAI"
+Theme.footer = "Made in Vietnam 🇻🇳"
+
+return Theme
