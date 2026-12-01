@@ -1,0 +1,34 @@
+-- ANHDEPZAI CORE
+
+local Core = {}
+
+Core.version = "1.0"
+
+function Core.checkGG()
+    if not gg then
+        return false
+    end
+    return true
+end
+
+function Core.toast(message)
+    gg.toast("🔷 ANHDEPZAI\n" .. tostring(message))
+end
+
+function Core.alert(title, message)
+    gg.alert(
+        tostring(message),
+        "OK"
+    )
+end
+
+function Core.info()
+    gg.alert(
+        "ANHDEPZAI UI LIBRARY\n\n" ..
+        "Version: " .. Core.version ..
+        "\nPlatform: GameGuardian" ..
+        "\nLanguage: Lua"
+    )
+end
+
+return Core
